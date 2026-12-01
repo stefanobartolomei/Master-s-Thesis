@@ -21,7 +21,7 @@ The source model follows [arXiv:0901.1661](https://arxiv.org/abs/0901.1661). The
 The thesis work has developed into two dedicated repositories:
 
 - [S-matrix-particle-production](https://github.com/stefanobartolomei/S-matrix-particle-production): calculations of Bogoliubov coefficients, selection rules, and production kernels for massive and massless fields of various spins. These notebooks reproduce the corresponding analytical results and plots originally included in this repository.
-- [PreheatingPP](https://github.com/stefanobartolomei/Preheating-particle-production): ongoing numerical work on spectator-field dynamics, resonant particle production, and gravitational-wave generation during preheating.
+- [Preheating-particle-production](https://github.com/stefanobartolomei/Preheating-particle-production): ongoing numerical work on spectator-field dynamics, resonant particle production, and gravitational-wave generation during preheating.
 
 The original thesis notebook [PREHEATING AND GW.nb](PREHEATING%20AND%20GW.nb) remains available here while the preheating code is prepared for the dedicated repository.
 
