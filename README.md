@@ -6,7 +6,7 @@ This repository focuses on the production of massive vector particles by tensor 
 
 ## Phase-transition calculation
 
-The notebook [Vector DM PhaseTransition.nb](Vector DM PhaseTransition.nb) contains:
+The notebook [Vector DM PhaseTransition.nb](Vector%DM%PhaseTransition.nb) contains:
 
 - The massive-vector production kernels and their analytical consistency checks.
 - A source-correlation template for bubble collisions during a first-order phase transition.
