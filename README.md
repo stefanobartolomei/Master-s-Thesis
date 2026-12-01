@@ -6,7 +6,7 @@ This repository focuses on the production of massive vector particles by tensor 
 
 ## Phase-transition calculation
 
-The notebook [Vector_DM_PhaseTransition.nb](Vector_DM_PhaseTransition.nb) contains:
+The notebook [Vector DM PhaseTransition.nb](Vector DM PhaseTransition.nb) contains:
 
 - The massive-vector production kernels and their analytical consistency checks.
 - A source-correlation template for bubble collisions during a first-order phase transition.
@@ -14,16 +14,16 @@ The notebook [Vector_DM_PhaseTransition.nb](Vector_DM_PhaseTransition.nb) contai
 - The conversion of the particle yield into a present-day relic abundance.
 - Abundance plots, parameter contours, and gravitational-wave spectra.
 
-The source model follows Caprini, Durrer, Konstandin, and Servant ([arXiv:0901.1661](https://arxiv.org/abs/0901.1661)). The application is closely related to the connection between gravitational particle production and gravitational-wave sources discussed by Redi and Tesi ([arXiv:2606.28297](https://arxiv.org/abs/2606.28297)), here studied for massive vector particles.
+The source model follows [arXiv:0901.1661](https://arxiv.org/abs/0901.1661). The application is closely related to the connection between gravitational particle production and gravitational-wave sources discussed by Redi and Tesi in [arXiv:2606.28297](https://arxiv.org/abs/2606.28297), here studied for massive vector particles.
 
 ## Related repositories
 
 The thesis work has developed into two dedicated repositories:
 
-- [S-matrix-particle-production](https://github.com/stefanobartolomei/S-matrix-particle-production): updated calculations of Bogoliubov coefficients, selection rules, and production kernels for massive and massless fields of various spins. These notebooks reproduce the corresponding analytical results and plots originally included in this repository.
+- [S-matrix-particle-production](https://github.com/stefanobartolomei/S-matrix-particle-production): calculations of Bogoliubov coefficients, selection rules, and production kernels for massive and massless fields of various spins. These notebooks reproduce the corresponding analytical results and plots originally included in this repository.
 - [PreheatingPP](https://github.com/stefanobartolomei/PreheatingPP): ongoing numerical work on spectator-field dynamics, resonant particle production, and gravitational-wave generation during preheating.
 
-The original thesis notebook [PREHEATING AND GW.nb](PREHEATING%20AND%20GW.nb) remains available here while the preheating code is prepared for the dedicated repository.
+The original thesis notebook [PREHEATING AND GW.nb](PREHEATING%20AND%20GW.nb) remains available here while the preheating code is prepared for the dedicated repository [PreheatingPP](https://github.com/stefanobartolomei/PreheatingPP).
 
 ## Requirements and use
 
