@@ -1,49 +1,62 @@
 # Master's thesis: gravitational particle production
 
-Mathematica calculations developed during my Master's thesis on particle production induced by gravitational inhomogeneities.
+Research code developed during my Master's thesis on particle production
+induced by gravitational inhomogeneities, together with links to its
+subsequent development.
 
-This repository focuses on the production of massive vector particles by tensor metric perturbations generated during a first-order phase transition. It connects the analytical production kernels to a model of the gravitational source and estimates the resulting present-day dark-matter abundance.
+## Main repositories
 
-## Phase-transition calculation
+The main analytical and numerical calculations are maintained in two
+dedicated repositories:
 
-The notebook [Vector DM PhaseTransition.nb](Vector%20DM%20PhaseTransition.nb) contains:
+- **[S-matrix-particle-production](https://github.com/stefanobartolomei/S-matrix-particle-production)**  
+  Analytical calculations of gravitational particle production using
+  the S-matrix formalism. Includes Bogoliubov coefficients, symmetry
+  selection rules, and production kernels for massive and massless
+  fields of various spins.
 
-- The massive-vector production kernels and their analytical consistency checks.
-- A source-correlation template for bubble collisions during a first-order phase transition.
-- Numerical integration over the allowed frequency and momentum region.
-- The conversion of the particle yield into a present-day relic abundance.
-- Abundance plots, parameter contours, and gravitational-wave spectra.
+- **[Preheating-particle-production](https://github.com/stefanobartolomei/Preheating-particle-production)**  
+  Numerical investigations of post-inflationary preheating, including
+  spectator-field dynamics, resonant particle production, backreaction
+  estimates, gravitational-wave generation, and gravitational-source
+  spectra.
 
-The source model follows [arXiv:0901.1661](https://arxiv.org/abs/0901.1661). The application is closely related to the connection between gravitational particle production and gravitational-wave sources discussed by Redi and Tesi in [arXiv:2606.28297](https://arxiv.org/abs/2606.28297), here studied for massive vector particles.
+These repositories contain the updated implementations and further
+developments of the corresponding thesis calculations. Start there
+for the analytical formalism and preheating applications.
 
-## Related repositories
+## Calculations retained here
 
-The thesis work has developed into two dedicated repositories:
+This repository retains complementary thesis calculations and original
+notebooks:
 
-- [S-matrix-particle-production](https://github.com/stefanobartolomei/S-matrix-particle-production): calculations of Bogoliubov coefficients, selection rules, and production kernels for massive and massless fields of various spins. These notebooks reproduce the corresponding analytical results and plots originally included in this repository.
-- [Preheating-particle-production](https://github.com/stefanobartolomei/Preheating-particle-production): ongoing numerical work on spectator-field dynamics, resonant particle production, and gravitational-wave generation during preheating.
+| Notebook | Contents |
+|---|---|
+| `Vector DM PhaseTransition.nb` | Application of massive-vector production kernels to tensor metric perturbations sourced by a first-order phase transition, including estimates of the resulting dark-matter abundance. |
+| `PREHEATING AND GW.nb` | Original thesis notebook on preheating and gravitational waves. See the dedicated preheating repository for the updated calculations. |
 
-The original thesis notebook [PREHEATING AND GW.nb](PREHEATING%20AND%20GW.nb) remains available here while the preheating code is prepared for the dedicated repository.
+### Vector dark matter from a phase transition
+
+The phase-transition notebook combines the massive-vector production
+kernels with a model of the gravitational source. It includes analytical
+consistency checks, numerical integrations, relic-abundance estimates,
+parameter contours, and gravitational-wave spectra.
+
+The source model follows
+[Caprini et al., arXiv:0901.1661](https://arxiv.org/abs/0901.1661).
+The application is closely related to the gravitational particle-production
+mechanism discussed by
+[Redi and Tesi, arXiv:2606.28297](https://arxiv.org/abs/2606.28297),
+here investigated for massive vector particles.
 
 ## Requirements and use
 
-The phase-transition notebook uses Wolfram Mathematica and [FeynCalc](https://feyncalc.github.io/).
+The notebooks require Wolfram Mathematica. The phase-transition
+calculation also uses [FeynCalc](https://feyncalc.github.io/).
 
-Load FeynCalc, then evaluate the notebook's definitions and analytical kernel calculations before running the numerical abundance sections. Physical parameters and numerical settings are specified within the notebook.
+Evaluate the initialization cells and analytical definitions before
+running the numerical sections. Review the physical parameters,
+integration limits, and numerical settings within each notebook.
 
-## References
-
-- R. Garani, M. Redi, and A. Tesi, *Particle production from inhomogeneities: general metric perturbations*. [arXiv:2502.12249](https://arxiv.org/abs/2502.12249).
-- M. Redi and A. Tesi, *Particle Production from Inhomogeneities: the off-shell side of gravitational waves*. [arXiv:2606.28297](https://arxiv.org/abs/2606.28297).
-- C. Caprini, R. Durrer, T. Konstandin, and G. Servant, *General Properties of the Gravitational Wave Spectrum from Phase Transitions*. [arXiv:0901.1661](https://arxiv.org/abs/0901.1661).
-
-### Software
-
-- Wolfram Research, Inc., *Mathematica*, Version 15.0,
-  Champaign, IL (2026).
-  [Website](https://www.wolfram.com/mathematica/).
-
-- V. Shtabovenko, R. Mertig, and F. Orellana,
-  *FeynCalc 10: Do multiloop integrals dream of computer codes?*,
-  Comput. Phys. Commun. **306** (2025) 109357.
-  [arXiv:2312.14089](https://arxiv.org/abs/2312.14089)
+Execution instructions for the updated analytical and preheating
+calculations are provided in their respective repositories.
