@@ -53,7 +53,7 @@ dedicated repositories:
 
 Start with these repositories for the current analytical formalism
 and preheating calculations. The notebooks retained here document
-complementary applications and original thesis calculations.
+complementary applications and thesis calculations.
 
 ## Repository content
 
@@ -76,15 +76,15 @@ gravitational particle production and gravitational-wave sources
 discussed by Redi and Tesi [arXiv:2606.28297], here investigated
 for massive vector particles.
 
-### Original preheating calculation
+### Preheating calculation
 
 The preheating notebook is retained as part of the original thesis work.
 For updated implementations, numerical checks, and additional scenarios,
 use the dedicated preheating repository linked above.
 
-## Requirements and execution
+## Getting started
 
-The notebooks require Wolfram Mathematica. The phase-transition
+The notebooks require Wolfram Mathematica (tested with Mathematica 15). The phase-transition
 calculation also uses [FeynCalc](https://feyncalc.github.io/).
 
 1. Download or clone the repository.
