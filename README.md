@@ -60,3 +60,38 @@ integration limits, and numerical settings within each notebook.
 
 Execution instructions for the updated analytical and preheating
 calculations are provided in their respective repositories.
+
+## References
+
+### Gravitational particle production
+
+- R. Garani, M. Redi, and A. Tesi,
+  *Particle production from inhomogeneities: general metric perturbations*.
+  [arXiv:2502.12249](https://arxiv.org/abs/2502.12249).
+
+- M. Redi and A. Tesi,
+  *Particle Production from Inhomogeneities: the off-shell side of
+  gravitational waves*.
+  [arXiv:2606.28297](https://arxiv.org/abs/2606.28297).
+
+### Gravitational waves from phase transitions
+
+- C. Caprini, R. Durrer, T. Konstandin, and G. Servant,
+  *General Properties of the Gravitational Wave Spectrum from
+  Phase Transitions*.
+  [arXiv:0901.1661](https://arxiv.org/abs/0901.1661).
+
+References specific to the analytical formalism and preheating
+calculations are also collected in the corresponding dedicated
+repositories.
+
+### Software
+
+- Wolfram Research, Inc., *Mathematica*, Version 15.0,
+  Champaign, IL (2026).
+  [Website](https://www.wolfram.com/mathematica/).
+
+- V. Shtabovenko, R. Mertig, and F. Orellana,
+  *FeynCalc 10: Do multiloop integrals dream of computer codes?*
+  [arXiv:2312.14089](https://arxiv.org/abs/2312.14089).
+  [Website](https://feyncalc.github.io/).
