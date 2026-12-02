@@ -1,4 +1,4 @@
-# Master's thesis: Particle Production From Gravitational Inhomogeneities via the S-Matrix Formalism: Theory and Applications to Phase Transitions and Preheating
+# Particle Production From Gravitational Inhomogeneities via the S-Matrix Formalism: Theory and Applications to Phase Transitions and Preheating
 
 Research code developed during my Master's thesis on particle production
 induced by gravitational inhomogeneities, together with links to its
