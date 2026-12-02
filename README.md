@@ -42,3 +42,8 @@ Load FeynCalc, then evaluate the notebook's definitions and analytical kernel ca
 - Wolfram Research, Inc., *Mathematica*, Version 15.0,
   Champaign, IL (2026).
   [Website](https://www.wolfram.com/mathematica/).
+
+- V. Shtabovenko, R. Mertig, and F. Orellana,
+  *FeynCalc 10: Do multiloop integrals dream of computer codes?*,
+  Comput. Phys. Commun. **306** (2025) 109357.
+  [arXiv:2312.14089](https://arxiv.org/abs/2312.14089)
