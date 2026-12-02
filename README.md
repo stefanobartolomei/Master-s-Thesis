@@ -1,64 +1,102 @@
-# Particle Production From Gravitational Inhomogeneities via the S-Matrix Formalism: Theory and Applications to Phase Transitions and Preheating
+# Particle Production from Gravitational Inhomogeneities via the S-Matrix Formalism
 
-Research code developed during my Master's thesis on particle production
-induced by gravitational inhomogeneities, together with links to its
-subsequent development.
+*Theory and Applications to Phase Transitions and Preheating*
 
-## Main repositories
+Code accompanying my Master's thesis,
+together with links to the dedicated repositories containing updated
+calculations and subsequent developments.
 
-The main analytical and numerical calculations are maintained in two
+## Abstract
+
+We investigate particle production induced by gravitational
+inhomogeneities using the S-matrix formalism of quantum field theory.
+Within a perturbative treatment around Minkowski spacetime, metric
+fluctuations act as external classical sources that induce vacuum
+transitions into particle pairs. At leading order, we establish the
+relation between the corresponding Feynman amplitudes and Bogoliubov
+coefficients, providing a common framework for massive and massless
+fields of spins 0, 1/2, and 1. Discrete symmetries yield selection rules
+that reduce the number of independent coefficients. For stochastic
+gravitational backgrounds, the production rate is expressed in terms
+of source correlations and spin-dependent production kernels.
+
+We apply this framework to tensor perturbations generated during
+cosmological first-order phase transitions and post-inflationary
+preheating. In the phase-transition application, we study a massive
+vector field coupled exclusively to gravity, estimate its present-day
+relic abundance, and investigate the parameter regions that reproduce
+the observed dark-matter density. During preheating, resonantly amplified
+spectator fluctuations source tensor perturbations whose correlations
+are evaluated numerically and used to estimate gravitational production
+of conformal particle species. Both applications distinguish the
+time-like configurations responsible for particle production from the
+light-like configurations associated with gravitational-wave emission,
+connecting dark-sector production and gravitational radiation through
+their common cosmological source.
+
+## Related repositories
+
+The main analytical and preheating calculations are maintained in
 dedicated repositories:
 
 - **[S-matrix-particle-production](https://github.com/stefanobartolomei/S-matrix-particle-production)**  
-  Analytical calculations of gravitational particle production using
-  the S-matrix formalism. Includes Bogoliubov coefficients, symmetry
-  selection rules, and production kernels for massive and massless
-  fields of various spins.
+  Analytical calculations of Bogoliubov coefficients, symmetry selection
+  rules, and production kernels for massive and massless fields.
+  Contains the updated implementations of the formalism developed
+  in Chapters 4 and 5.
 
 - **[Preheating-particle-production](https://github.com/stefanobartolomei/Preheating-particle-production)**  
-  Numerical investigations of post-inflationary preheating, including
-  spectator-field dynamics, resonant particle production, backreaction
-  estimates, gravitational-wave generation, and gravitational-source
-  spectra.
+  Numerical studies of spectator-field dynamics, resonant particle
+  production, backreaction estimates, gravitational waves, and
+  gravitational-source spectra. Contains updated calculations and
+  further developments of the preheating application in Chapter 7.
 
-These repositories contain the updated implementations and further
-developments of the corresponding thesis calculations. Start there
-for the analytical formalism and preheating applications.
+Start with these repositories for the current analytical formalism
+and preheating calculations. The notebooks retained here document
+complementary applications and original thesis calculations.
 
-## Calculations retained here
+## Repository content
 
-This repository retains complementary thesis calculations and original
-notebooks:
-
-| Notebook | Contents |
-|---|---|
-| `Vector DM PhaseTransition.nb` | Application of massive-vector production kernels to tensor metric perturbations sourced by a first-order phase transition, including estimates of the resulting dark-matter abundance. |
-| `PREHEATING AND GW.nb` | Original thesis notebook on preheating and gravitational waves. See the dedicated preheating repository for the updated calculations. |
+| Notebook | Contents | Thesis connection |
+|---|---|---|
+| `Vector DM PhaseTransition.nb` | Massive-vector production by tensor metric perturbations sourced by a first-order phase transition, including production kernels, consistency checks, relic-abundance estimates, parameter contours, and gravitational-wave spectra. | Chapter 6 |
+| `PREHEATING AND GW.nb` | Original calculations of spectator dynamics, tensor perturbations, gravitational waves, and gravitational particle production during preheating. | Chapter 7 |
 
 ### Vector dark matter from a phase transition
 
 The phase-transition notebook combines the massive-vector production
-kernels with a model of the gravitational source. It includes analytical
-consistency checks, numerical integrations, relic-abundance estimates,
-parameter contours, and gravitational-wave spectra.
+kernels with a phenomenological description of the gravitational source
+generated by bubble collisions. Numerical integrations determine the
+produced particle abundance and its dependence on the vector mass and
+phase-transition parameters.
 
-The source model follows
-[Caprini et al., arXiv:0901.1661](https://arxiv.org/abs/0901.1661).
-The application is closely related to the gravitational particle-production
-mechanism discussed by
-[Redi and Tesi, arXiv:2606.28297](https://arxiv.org/abs/2606.28297),
-here investigated for massive vector particles.
+The source model follows Caprini et al. [arXiv:0901.1661].
+The application is closely related to the connection between
+gravitational particle production and gravitational-wave sources
+discussed by Redi and Tesi [arXiv:2606.28297], here investigated
+for massive vector particles.
 
-## Requirements and use
+### Original preheating calculation
+
+The preheating notebook is retained as part of the original thesis work.
+For updated implementations, numerical checks, and additional scenarios,
+use the dedicated preheating repository linked above.
+
+## Requirements and execution
 
 The notebooks require Wolfram Mathematica. The phase-transition
 calculation also uses [FeynCalc](https://feyncalc.github.io/).
 
-Evaluate the initialization cells and analytical definitions before
-running the numerical sections. Review the physical parameters,
-integration limits, and numerical settings within each notebook.
+1. Download or clone the repository.
+2. Open the selected notebook in Mathematica.
+3. Evaluate the initialization cells, including package loading where
+   required, followed by the definitions and analytical calculations.
+4. Review the physical parameters, integration limits, and numerical
+   settings before evaluating the numerical sections.
+5. Evaluate subsequent sections in order to reproduce the calculations
+   and figures.
 
-Execution instructions for the updated analytical and preheating
+Execution instructions for the updated S-matrix and preheating
 calculations are provided in their respective repositories.
 
 ## References
@@ -70,8 +108,8 @@ calculations are provided in their respective repositories.
   [arXiv:2502.12249](https://arxiv.org/abs/2502.12249).
 
 - M. Redi and A. Tesi,
-  *Particle Production from Inhomogeneities: the off-shell side of
-  gravitational waves*.
+  *Particle Production from Inhomogeneities: the off-shell side
+  of gravitational waves*.
   [arXiv:2606.28297](https://arxiv.org/abs/2606.28297).
 
 ### Gravitational waves from phase transitions
@@ -81,9 +119,20 @@ calculations are provided in their respective repositories.
   Phase Transitions*.
   [arXiv:0901.1661](https://arxiv.org/abs/0901.1661).
 
-References specific to the analytical formalism and preheating
-calculations are also collected in the corresponding dedicated
-repositories.
+### Preheating and gravitational waves
+
+- L. Kofman, A. Linde, and A. A. Starobinsky,
+  *Towards the Theory of Reheating After Inflation*.
+  [arXiv:hep-ph/9704452](https://arxiv.org/abs/hep-ph/9704452).
+
+- J.-F. Dufaux, A. Bergman, G. N. Felder, L. Kofman, and J.-P. Uzan,
+  *Theory and Numerics of Gravitational Waves from Preheating
+  after Inflation*.
+  [arXiv:0707.0875](https://arxiv.org/abs/0707.0875).
+
+- D. G. Figueroa and F. Torrenti,
+  *Gravitational wave production from preheating: parameter dependence*.
+  [arXiv:1707.04533](https://arxiv.org/abs/1707.04533).
 
 ### Software
 
