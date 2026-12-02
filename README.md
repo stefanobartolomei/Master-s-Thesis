@@ -36,3 +36,9 @@ Load FeynCalc, then evaluate the notebook's definitions and analytical kernel ca
 - R. Garani, M. Redi, and A. Tesi, *Particle production from inhomogeneities: general metric perturbations*. [arXiv:2502.12249](https://arxiv.org/abs/2502.12249).
 - M. Redi and A. Tesi, *Particle Production from Inhomogeneities: the off-shell side of gravitational waves*. [arXiv:2606.28297](https://arxiv.org/abs/2606.28297).
 - C. Caprini, R. Durrer, T. Konstandin, and G. Servant, *General Properties of the Gravitational Wave Spectrum from Phase Transitions*. [arXiv:0901.1661](https://arxiv.org/abs/0901.1661).
+
+### Software
+
+- Wolfram Research, Inc., *Mathematica*, Version 15.0,
+  Champaign, IL (2026).
+  [Website](https://www.wolfram.com/mathematica/).
